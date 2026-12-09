@@ -1,0 +1,8 @@
+data/
+tap_fun_train.csv
+players.csv
+.ipynb_checkpoints/
+.venv/
+.idea/
+.DS_Store
+.env
